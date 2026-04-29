@@ -186,18 +186,6 @@ python -m uvicorn app.main:app --reload --port 8000
 | RTX 4060 | 12GB | 使用 `enable_model_cpu_offload()` |
 | RTX 4080+ | 16GB+ | 可使用完整GPU加载 |
 
-## 团队成员
-
-- 魏浩斌
-- 毛延颖
-- 郝炳成
-- 高先泽
-- 张凯
-
-**指导教师**: 张月娟 副教授
-
-**依托项目**: 甘肃农业大学大学生创新创业训练计划（SIETP）
-
 ## License
 
 MIT License
